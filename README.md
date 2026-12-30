@@ -71,7 +71,7 @@ This folder contains my learning achievements and credentials from OpenAI Academ
 | Credential | Issuer | Type |
 |---|---|---|
 | AI Foundations | OpenAI Academy | Course Badge |
-| [Your other course] | OpenAI Academy | Certificate / Badge |
+
 
 ## Skills Developed
 - Artificial Intelligence Fundamentals
