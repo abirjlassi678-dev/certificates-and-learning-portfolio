@@ -62,3 +62,21 @@ jlassi-abir-9257b83a4
 Issued by Anthropic – Claude Academy
 
 [View Certificate](https://academy.claude.com/verify/afbc7bf59dda8acaac2a9df18a7346c3)
+# OpenAI Credentials 🤖
+
+This folder contains my learning achievements and credentials from OpenAI Academy.
+
+## Certificates & Badges
+
+| Credential | Issuer | Type |
+|---|---|---|
+| AI Foundations | OpenAI Academy | Course Badge |
+| [Your other course] | OpenAI Academy | Certificate / Badge |
+
+## Skills Developed
+- Artificial Intelligence Fundamentals
+- Prompt Engineering
+- Responsible AI
+- Applied AI
+
+**Credential verification:** [https://oaiacademy.credential.net/e0696fd6-8bd6-4c37-a375-64a28816692a#acc.yuwvqsIX]
