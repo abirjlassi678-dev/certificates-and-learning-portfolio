@@ -56,3 +56,9 @@ https://learn.microsoft.com/api/achievements/share/fr-fr/abirjlassi-4785/ZJY4QA5
 jlassi-abir-9257b83a4
 ]
 - Email: [abirjlassi678@gmail.com]
+### 🤖 Claude AI Fluency
+
+**AI Fluency: Framework and Foundations**
+Issued by Anthropic – Claude Academy
+
+[View Certificate](https://academy.claude.com/verify/afbc7bf59dda8acaac2a9df18a7346c3)
